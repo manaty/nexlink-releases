@@ -1,9 +1,9 @@
-version: 0.2.15
+version: 0.2.16
 files:
-  - url: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.15/Nexlink-0.2.15.AppImage
-    sha512: BvXM/OWoUhzZlsJTFQEhiE90/gYZTmUFR3vo/qZE4TuuGBMqbD/lDtPlkpH47EYpLqZj2Hs5Jmh5WaFs+3ADMQ==
-    size: 150469303
-    blockMapSize: 158411
-path: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.15/Nexlink-0.2.15.AppImage
-sha512: BvXM/OWoUhzZlsJTFQEhiE90/gYZTmUFR3vo/qZE4TuuGBMqbD/lDtPlkpH47EYpLqZj2Hs5Jmh5WaFs+3ADMQ==
-releaseDate: '2026-12-09T03:12:15.394Z'
+  - url: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.16/Nexlink-0.2.16.AppImage
+    sha512: OIRVs3llPk8kPsaJrwFYdk8JpSNlvjkYwyRE1AkFHAmNZdzRHGL16S4IAr3k4DYSnudRjO/w6rTqPx+JQi4R/A==
+    size: 150473485
+    blockMapSize: 158497
+path: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.16/Nexlink-0.2.16.AppImage
+sha512: OIRVs3llPk8kPsaJrwFYdk8JpSNlvjkYwyRE1AkFHAmNZdzRHGL16S4IAr3k4DYSnudRjO/w6rTqPx+JQi4R/A==
+releaseDate: '2026-12-09T09:14:43.137Z'
