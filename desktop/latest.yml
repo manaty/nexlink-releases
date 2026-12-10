@@ -1,8 +1,8 @@
-version: 0.2.17
+version: 0.2.18
 files:
-  - url: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.17/Nexlink.Setup.0.2.17.exe
-    sha512: nPNFDWIAHwamQA8qqiAhRXgKKrU5oIWO5C0b4wACqY8GC9ZG62CNbyPRykDDLplcPN2TnqZXFmb+h0LEU/bk8A==
-    size: 116596987
-path: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.17/Nexlink.Setup.0.2.17.exe
-sha512: nPNFDWIAHwamQA8qqiAhRXgKKrU5oIWO5C0b4wACqY8GC9ZG62CNbyPRykDDLplcPN2TnqZXFmb+h0LEU/bk8A==
-releaseDate: '2026-12-09T20:05:12.396Z'
+  - url: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.18/Nexlink.Setup.0.2.18.exe
+    sha512: i8fuxoqSwTGNeXFbIlbtQ1pzYfXJT4z+Q8zDEPPKH4KUzLdKe2cxwbZe2JneIKu+MC5mMrhQFbmHXn0Nq3nEfQ==
+    size: 116597837
+path: https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.18/Nexlink.Setup.0.2.18.exe
+sha512: i8fuxoqSwTGNeXFbIlbtQ1pzYfXJT4z+Q8zDEPPKH4KUzLdKe2cxwbZe2JneIKu+MC5mMrhQFbmHXn0Nq3nEfQ==
+releaseDate: '2026-12-10T06:12:00.001Z'

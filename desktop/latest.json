@@ -1,9 +1,9 @@
 {
   "product": "nexlink-desktop",
-  "version": "0.2.17",
+  "version": "0.2.18",
   "channel": "stable",
-  "released_at": "2026-12-09T20:44:56Z",
-  "release_url": "https://github.com/manaty/nexlink-releases/releases/tag/desktop-v0.2.17",
+  "released_at": "2026-12-10T06:28:22Z",
+  "release_url": "https://github.com/manaty/nexlink-releases/releases/tag/desktop-v0.2.18",
   "files": {
     "macos-arm64": {
       "name": "Nexlink-0.2.8-universal.dmg",
@@ -20,25 +20,25 @@
       "sha256": "3bb6201c3d4ea0f4a1261a933c51a945635676fc7f5eb8a76d67b66101a1906b"
     },
     "linux-appimage-x64": {
-      "name": "Nexlink-0.2.17.AppImage",
-      "path": "installers/Nexlink-0.2.17.AppImage",
-      "url": "https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.17/Nexlink-0.2.17.AppImage",
-      "bytes": 150477135,
-      "sha256": "eb2b3e7ed6e65fc7a02d499fa858831c3a20cdb1d9d7c508cd02d95e72852b08"
+      "name": "Nexlink-0.2.18.AppImage",
+      "path": "installers/Nexlink-0.2.18.AppImage",
+      "url": "https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.18/Nexlink-0.2.18.AppImage",
+      "bytes": 150481425,
+      "sha256": "5ec200f0c5239204ac41d088107a8382ae18789a6d4f327bff110871a0820732"
     },
     "windows-x64": {
-      "name": "Nexlink.Setup.0.2.17.exe",
-      "path": "installers/Nexlink.Setup.0.2.17.exe",
-      "url": "https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.17/Nexlink.Setup.0.2.17.exe",
-      "bytes": 116596987,
-      "sha256": "825afa478003f5079b8d20d50b3988cac9fda40df29185a98838fe3f0e3baf13"
+      "name": "Nexlink.Setup.0.2.18.exe",
+      "path": "installers/Nexlink.Setup.0.2.18.exe",
+      "url": "https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.18/Nexlink.Setup.0.2.18.exe",
+      "bytes": 116597837,
+      "sha256": "abd20e7e061395d616b9f43f599c62fa1af4f04d6c3bc66ce5d506c20691bf92"
     },
     "linux-deb-x64": {
-      "name": "nexlink-desktop_0.2.17_amd64.deb",
-      "path": "installers/nexlink-desktop_0.2.17_amd64.deb",
-      "url": "https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.17/nexlink-desktop_0.2.17_amd64.deb",
-      "bytes": 115634260,
-      "sha256": "71b99e52fa1f477bd1e1eba9b28f96f3f964545999d0d419bf21a875c98c9963"
+      "name": "nexlink-desktop_0.2.18_amd64.deb",
+      "path": "installers/nexlink-desktop_0.2.18_amd64.deb",
+      "url": "https://github.com/manaty/nexlink-releases/releases/download/desktop-v0.2.18/nexlink-desktop_0.2.18_amd64.deb",
+      "bytes": 115633684,
+      "sha256": "e499233e8c983a6d68923c437d7b8fe67fafb590d807fad8b35f83cb1e7376e1"
     }
   }
 }
